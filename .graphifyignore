@@ -1,0 +1,10 @@
+# Local scope for CodeAF graph
+/*
+!/cmd/
+!/cmd/**
+!/internal/
+!/internal/**
+!/relay/
+!/relay/**
+!/README.md
+!/AGENTS.md
